@@ -21,6 +21,7 @@ Here's documentation for all official plugins as well as developing your own.  A
 
 * [[Plugins Home|Plugins]]
 * [[GD Reflection Plugin Docs|Plugins - GD Reflection]]
+* [[Plugin Development]]
 
 h2. Developers
 
