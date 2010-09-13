@@ -213,9 +213,9 @@ catch (Exception $e)
      // handle error here however you'd like
 }
 
-$thumb->rotate('CW');
+$thumb->rotateImage('CW');
 // or:
-// $thumb->rotate('CCW');
+// $thumb->rotateImage('CCW');
 $thumb->show();
 
 ?>
