@@ -8,7 +8,6 @@ h2. Documentation
 
 I'd like to think that I've covered most everything, but if you find the documentation unclear or lacking in any way, feel free to open a ticket with your suggestions, comments, or questions.  Please limit questions ONLY to the documentation... if you need support, visit the "forums":http://phpthumb.gxdlabs.com/forums
 
-* [[Docs]] - Documentation Home
 * [[Installation]]
 * [[Configuration]]
 * [[Getting Started]]
