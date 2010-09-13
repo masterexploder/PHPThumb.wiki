@@ -1,7 +1,5 @@
 h1. Welcome
 
-bq. *NOTE* I'm currently migrating this wiki from the old trac wiki.  If you'd like MAJOR brownie points, you're more than welcome to contribute to the effort... it would be greatly appreciated :)  The old wiki site: "http://trac.gxdlabs.com/projects/phpthumb/wiki":http://trac.gxdlabs.com/projects/phpthumb/wiki
-
 This wiki is intended to provide end-user documentation for the PHP Thumb library.  If you're interested in contributing or developing, there is a section for developers as well.
 
 h2. Documentation
