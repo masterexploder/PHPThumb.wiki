@@ -66,7 +66,7 @@ The options array allows you to customize the behavior of the library a bit.  So
 |preserveAlpha|Whether or not to preserve alpha transparency in PNG files|true|true / false|
 |alphaMaskColor|What rgb color should be used for the alpha mask|@array(255,255,255)@|@array([0-255], [0-255], [0-255])@|
 |preserveTransparency|Whether or not to preserve transparency in GIF files|true|true / false|
-|alphaMaskColor|What rgb color should be used for the transparency mask|@array(255,255,255)@|@array([0-255], [0-255], [0-255])@|
+|transparencyMaskColor|What rgb color should be used for the transparency mask|@array(255,255,255)@|@array([0-255], [0-255], [0-255])@|
 
 Overriding any of these values is easy.  You simply need to pass an associative array with whatever key / value pairs you wish to override, you need not pass all options.  You can even pass additional options if you want (perhaps for plugins).  So, let's say we want to change the jpeg quality and allow images to resize up.  Here's what that code would look like:
 
