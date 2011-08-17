@@ -3,6 +3,7 @@ This page is meant to provide a quick reference to all the public functions avai
 h2. API Functions
 
 * adaptiveResize ($width, $height)
+* adaptiveResizeQuadrant ($width, $height, $quadrant = 'T|B|C|L|R')
 * crop ($startX, $startY, $cropWidth, $cropHeight)
 * cropFromCenter ($cropWidth, $cropHeight = null)
 * resize ($maxWidth, $maxHeight)
