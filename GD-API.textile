@@ -3,15 +3,17 @@ This page is meant to provide a quick reference to all the public functions avai
 h2. API Functions
 
 * adaptiveResize ($width, $height)
+* adaptiveResizePercent($width, $height, $percent = 50)
 * adaptiveResizeQuadrant ($width, $height, $quadrant = 'T|B|C|L|R')
 * crop ($startX, $startY, $cropWidth, $cropHeight)
 * cropFromCenter ($cropWidth, $cropHeight = null)
+* pad ($width, $height, $color=array(255, 255, 255))
 * resize ($maxWidth, $maxHeight)
 * resizePercent ($percent)
 * rotateImage ($direction = 'CW')
 * rotateImageNDegrees ($degrees)
-* save ($fileName)
-* show ()
+* save ($fileName, $format = 'GIF|JPG|PNG')
+* show ($rawData = false)
 
 h2. Getters / Setters
 
