@@ -1,6 +1,6 @@
 This page is meant to provide a quick reference to all the public functions available when using the GD implementation of the library.  For more information on how to use the functions, you can either head over to the [[usage|Basic Usage]] page or check out the "api docs":http://phpthumb.gxdlabs.com/apidocs/
 
-h2. API Functions
+##API Functions
 
 * adaptiveResize ($width, $height)
 * adaptiveResizePercent($width, $height, $percent = 50)
@@ -15,7 +15,7 @@ h2. API Functions
 * save ($fileName, $format = 'GIF|JPG|PNG')
 * show ($rawData = false)
 
-h2. Getters / Setters
+##Getters / Setters
 
 * getCurrentDimensions ()
 * getErrorMessage ()
