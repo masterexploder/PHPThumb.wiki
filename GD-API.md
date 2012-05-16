@@ -1,4 +1,4 @@
-This page is meant to provide a quick reference to all the public functions available when using the GD implementation of the library.  For more information on how to use the functions, you can either head over to the [[usage|Basic Usage]] page or check out the "api docs":http://phpthumb.gxdlabs.com/apidocs/
+This page is meant to provide a quick reference to all the public functions available when using the GD implementation of the library.  For more information on how to use the functions, you can either head over to the [[usage|Basic Usage]] page or check out the [api docs](http://phpthumb.gxdlabs.com/apidocs/)
 
 ##API Functions
 
