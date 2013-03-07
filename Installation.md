@@ -6,23 +6,23 @@ And extract it into a directory in your app.  It doesn't really matter whether y
 	 	
 For example, let's say you've got the following structure:	 	
 	 	
-pre. /app	 	
-     /lib	 	
-     /core	 	
-     ...	 	
-/doc_root
+    pre. /app	 	
+         /lib	 	
+         /core	 	
+         ...	 	
+    /doc_root
 	 		 	
 and you want to install the PHP Thumb library in your lib directory.  Simply drop the extracted files into the lib folder, yielding:
 	 		 	
-pre. /app	 	
-     /lib	 	
-          /thumb_plugins	 	
-          GdThumb.inc.php	 	
-          ThumbBase.inc.php	 	
-          ThumbLib.inc.php	 	
-          ...	 	
-     /core	 	
-     ...	 	
-/doc_root
+    pre. /app	 	
+         /lib	 	
+              /thumb_plugins	 	
+              GdThumb.inc.php	 	
+              ThumbBase.inc.php	 	
+              ThumbLib.inc.php	 	
+              ...	 	
+         /core	 	
+         ...	 	
+    /doc_root
 
 That's it! Like I said, easy ;)
