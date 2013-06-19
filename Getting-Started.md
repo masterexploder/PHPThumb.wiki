@@ -1,4 +1,4 @@
-Assuming you've already [[installed|Installation]] and [[configured|Configuration]] the library the way you want, you're ready to start working with the library.  This page covers the basics of instantiating PHP Thumb objects and working with plugins.  We'll get into the actual thumbnailing goodness in the [[basic usage|Basic Usage]] section.
+啊啊啊Assuming you've already [[installed|Installation]] and [[configured|Configuration]] the library the way you want, you're ready to start working with the library.  This page covers the basics of instantiating PHP Thumb objects and working with plugins.  We'll get into the actual thumbnailing goodness in the [[basic usage|Basic Usage]] section.
 
 ##Include The Library
 
