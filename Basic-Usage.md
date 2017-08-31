@@ -4,7 +4,7 @@ Here's the original image all these examples will be using:
 
 ![](http://phpthumb.gxdlabs.com/images/test.jpg)
 
-##Showing vs Saving
+## Showing vs Saving
 
 The library allows you to either show an image after manipulation or save it to the filesystem.  We'll cover how to do these specifically later on this page, but let's go over a few important things to know first.
 
@@ -12,11 +12,11 @@ When showing an image, the library sends a header before the image stream.  Beca
 
 Saving images is pretty straight-forward, but it's important to make sure the directory that you're saving the images to is writable by the server.  It's also best to use the full, absolute path to the file when saving, rather than relative paths.
 
-##Resizing
+## Resizing
 
 So, let's take a look at some basic resize operations.  There are three different ways to resize with the library.
 
-###Basic Resizing
+### Basic Resizing
 
 To begin, let's assume we want to create a thumbnail from the above image that is no larger than 100x100 pixels.  To do that, we'd simply do the following:
 
@@ -44,7 +44,7 @@ Which outputs the following image:
 
 You should note that the actual image dimensions are 100x75 px.  This is because the resize function works off a best-fit algorithm.  Basically, it will make sure the width is no greater than the provided width and the same for the height.
 
-###Resize by Percentage
+### Resize by Percentage
 
 We can also resize by a certain percentage.  Let's take a look at what happens when we resize the original image to 50% of its original size:
 
@@ -71,7 +71,7 @@ Which yields:
 ![](http://phpthumb.gxdlabs.com/images/test-50-percent.jpg)
 
 
-###Adaptive Resizing
+### Adaptive Resizing
 
 Let's take a look at one more way to resize.  Most of the time, you'll want your thumbnails to be uniformly sized.  Luckily, there's a function that will do this for us.  What it does is resize the image to get as close as possible to the desired dimensions, then crops the image down to the proper size from the center.  This is called adaptive resizing.  Here's how we use it:
 
@@ -98,11 +98,11 @@ Which gives us the following:
 
 ![](http://phpthumb.gxdlabs.com/images/test-175x175-adaptive.jpg)
 
-##Cropping
+## Cropping
 
 The library also contains two handy cropping functions that allow you to crop from the center of the image, or from specific coordinates (useful when paired with JavaScript croppers).  Let's take a look at how these work.  
 
-###Crop From Center
+### Crop From Center
 
 First, a crop from center:
 
@@ -154,7 +154,7 @@ Which will give us the following image:
 
 ![](http://phpthumb.gxdlabs.com/images/test-cropfromcenter-square.jpg)
 
-###Vanilla Cropping
+### Vanilla Cropping
 
 You can also perform a regular ol' crop.  Simply give the function your starting x & y coordinates and the desired width and height:
 
@@ -183,11 +183,11 @@ The result:
 
 An important thing to note about all crops.  If your width, height, or coordinates are outside the image dimensions, the class will try its best to adjust them to fit the actual dimensions of the image.
 
-##Rotating Images
+## Rotating Images
 
 You can also rotate images.  Some versions of GD don't have image rotation enabled (this function is only available if PHP is compiled with the bundled version of the GD library).  If this is the case, the rotate functions will throw an exception letting you know this is the case.
 
-###90 Degree Rotations
+### 90 Degree Rotations
 
 The easiest way to rotate an image is either 90 degress clockwise or counter-clockwise.
 
@@ -217,7 +217,7 @@ And, you guessed it, we get this:
 ![](http://phpthumb.gxdlabs.com/images/test-rotate-cw.jpg)
 
 
-###Arbitrary Rotations
+### Arbitrary Rotations
 
 You can also rotate by an arbitrary amount of degrees.  Here's a quick sample:
 
@@ -244,7 +244,7 @@ Which gives us:
 
 ![](http://phpthumb.gxdlabs.com/images/test-rotate-180.jpg)
 
-##Saving Images
+## Saving Images
 
 Saving images is pretty easy.  You need only pass the full path to where you wish to save the image (including the file name) the the save function:
 
@@ -299,7 +299,7 @@ Valid formats are:
 
 *Note: If you go from an alpha to non-alpha image (i.e. PNG => JPG), you may see weird black matting.  This is a known issue and will be addressed in future releases*
 
-##Showing Images
+## Showing Images
 
 Showing images, at this point, should appear to be pretty easy.  But remember, there's a catch.  Since showing an image involves sending a header, you can't exactly just drop a `$thumb->show()` in the middle of your pages.  You can, however, write a PHP file that shows images for you.  Let's imagine you want to show a list of dynamically created thumbnails on a page.  Well, we can write a script that does this on-the-fly, and then incorporate that into the page.  Let's pretend this script is named "show_image.php" and it contains the following:
 
@@ -338,7 +338,7 @@ Now, all you need to do in the page you wish to display these images in is creat
 
 I personally don't recommend doing this for large lists of images, as your pages will produce significant load on your server.  However, this works great for showing a few images (or perhaps a one-off preview of something).
 
-##Chaining Functions
+## Chaining Functions
 
 One last bit of functionality that we should take a look at is the ability to chain function calls with the Library.  Say you want to resize your images down to 150x200 pixels, then crop this image from the center to a 100x100 pixel square.  Well, without chaining, your code would look like:
 
