@@ -1,6 +1,3 @@
-h1. Welcome
-
-***
 h2. New Repository and Documentation
 
 The new *PHPThumb* repository and wiki can be found here: 
