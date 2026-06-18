@@ -1,5 +1,28 @@
 h1. Welcome
 
+***
+h2. New Repository and Documentation
+
+The new *PHPThumb* repository and wiki can be found here: 
+* "https://github.com/PHPThumb/PHPThumb":https://github.com/PHPThumb/PHPThumb
+* "Wiki":https://github.com/PHPThumb/PHPThumb/wiki
+* "Packagist":https://packagist.org/packages/phpthumb/phpthumb : <pre><code>phpthumb/phpthumb</code></pre>
+
+PHP Thumb 2.4 ships now with **two interchangeable backends** sharing an identical fluent API:
+
+* **PHPThumb\GD** — built on the GD extension
+* **PHPThumb\Imagick** — built on the PECL Imagick extension (ImageMagick)
+
+Choose your backend at the `use` statement / `new` line and the rest of your code stays the same. Plugins, options, and method signatures are unified across both backends.
+
+If you find the documentation unclear or incomplete, please open an issue or start a thread in "Discussions":https://github.com/PHPThumb/PHPThumb/discussions.
+
+
+***
+
+
+
+
 This wiki is intended to provide end-user documentation for the PHP Thumb library.  If you're interested in contributing or developing, there is a section for developers as well.
 
 h2. Documentation
