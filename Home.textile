@@ -1,6 +1,6 @@
 h2. New Repository and Documentation
 
-The new *PHPThumb* repository and wiki can be found here: 
+The new official *PHPThumb* repository and wiki can be found here: 
 * "https://github.com/PHPThumb/PHPThumb":https://github.com/PHPThumb/PHPThumb
 * "Wiki":https://github.com/PHPThumb/PHPThumb/wiki
 * "Packagist":https://packagist.org/packages/phpthumb/phpthumb : <pre><code>phpthumb/phpthumb</code></pre>
